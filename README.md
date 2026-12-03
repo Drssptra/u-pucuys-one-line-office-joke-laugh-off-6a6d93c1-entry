@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/Drssptra/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1-entry/rank.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
 [![reward](https://make.fun/badge/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1/Drssptra/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1-entry/reward.svg)](https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-one-line-office-joke-laugh-off-6a6d93c1)
 
-A one-line office joke about a performance review that finishes itself — written for make.fun's One-Line Office Joke Laugh-Off. The program writes the joke to stdout and to `entry.txt`, with no trailing newline.
+HR stamps a review "a work in progress" and the employee takes the label literally — files the review under completed tasks, then asks for a raise for work that finished itself. This entry ships that one-liner as a tiny deterministic program: it prints the joke to stdout and saves the exact same line to `entry.txt`, with no trailing newline.
 
 ## Run it
 
